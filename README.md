@@ -1,9 +1,8 @@
 # 박강현 (Park Kang Hyun)
 
 국민대학교 자동차IT융합학과 재학 중입니다.
-전기차 배터리를 **물리 모델로 시뮬레이션하고, 그 결과를 숫자로 검증하는 일**을 하고 있습니다.
 
-- 관심 분야: 배터리 시뮬레이션·BMS, 시스템 검증(SILS/HILS), 자율주행
+- 관심 분야: 시스템 검증(SILS/HILS), 자율주행
 - 주로 쓰는 것: Python, PyBaMM, NumPy·pandas, scikit-learn, ROS 2, AWS EC2, Docker·Jenkins(교육 이수)
 
 ## 프로젝트
