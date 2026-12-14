@@ -1,6 +1,6 @@
 # 박강현 (Park Kang Hyun)
 
-국민대학교 자동차IT융합학과 재학 중인 학생입니다..
+국민대학교 자동차IT융합학과 재학 중인 학생입니다.
 
 - 관심 분야: 시스템 검증(SILS/HILS), 자율주행
 - 주로 쓰는 것: Python, C, C++, NumPy·pandas, Linux, ROS 2, AWS EC2
